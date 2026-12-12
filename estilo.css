@@ -1,0 +1,87 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f9e9;
+    color: #333;
+}
+
+/* MENU */
+
+.navbar {
+    background-color: #286b45;
+}
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: bold;
+}
+
+/* INÍCIO */
+
+.inicio {
+    background: linear-gradient(135deg, #70c75c, #b5e66d);
+    padding: 100px 20px;
+    color: #173d25;
+}
+
+.inicio h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.inicio p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+/* TÍTULOS */
+
+h2 {
+    color: #286b45;
+    font-weight: bold;
+}
+
+/* CARDS */
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-title {
+    color: #286b45;
+    font-weight: bold;
+}
+
+/* ILHAS */
+
+.ilhas {
+    background-color: #e2f3d5;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #286b45;
+    color: white;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    padding: 15px;
+}
